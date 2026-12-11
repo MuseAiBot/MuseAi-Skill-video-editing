@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-Skill-video-editing
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "FED-OS Muse Skills — self-contained skill packages for AI Muse agents, including the video-editor skill. No build step."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Skill-video-editing"
+url: "https://museaibot.github.io/MuseAi-Skill-video-editing/"
+license: MIT
+keywords:
+  - skill
+  - video
+  - editing
+  - muse-ai
+  - museaibot
